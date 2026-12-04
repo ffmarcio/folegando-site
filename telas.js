@@ -128,7 +128,7 @@
 
   T.admin = function () {
     var lin = function (a, b, c, d) { return '<div class="lin"><b style="width:14px;color:var(--t3)">' + a + '</b><span style="flex:1;color:#fff">' + b + '</span><span>' + c + '</span><b style="font:800 14px var(--display);color:#fff;width:48px;text-align:right">' + d + '</b></div>'; };
-    return '<div class="navegador"><div class="barra"><i></i><i></i><i></i><span>admin.folegando.com.br</span></div><div class="admin">' +
+    return '<div class="navegador"><div class="barra"><i></i><i></i><i></i><span>treinador.folegando.com.br</span></div><div class="admin">' +
       '<div class="lado"><div class="lockup" style="font-size:19px;margin-bottom:10px">' + ANEL + '<span class="wordmark">folegando<span class="ponto">.</span></span></div>' +
       '<div class="it">Modelos de treino</div><div class="it">Biblioteca</div><div class="it">Atividades</div><div class="it">Interessados</div>' +
       '<div class="mini" style="margin-top:10px">Comunidades</div><div class="it on">Estúdio Força</div><div class="it">Corrida de domingo</div><div class="it">Turma da manhã</div></div>' +
